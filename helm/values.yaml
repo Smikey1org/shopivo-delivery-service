@@ -1,7 +1,7 @@
 
 image:
   repository: smikey1/shopivo-delivery-service
-  tag: v1.0.0
+  tag: sha-e4c1a5da36c0ef1736c9de3c1dd173826f92a77c
   pullPolicy: IfNotPresent
   imagePullSecrets: []
 
