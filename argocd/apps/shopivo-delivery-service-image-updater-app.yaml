@@ -1,0 +1,21 @@
+apiVersion: argoproj.io/v1alpha1
+kind: Application
+metadata:
+  name: shopivo-delivery-service-image-updater-app
+  namespace: argocd
+
+spec:
+  project: default
+
+  source:
+    repoURL: https://github.com/Smikey1org/shopivo-delivery-service.git
+    targetRevision: main
+    path: argocd/image-updater
+
+  destination:
+    server: https://kubernetes.default.svc
+    namespace: shopivo
+
+  syncPolicy:
+    syncOptions:
+      - CreateNamespace=true

@@ -1,0 +1,19 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: shopivo-delivery-service
+  description: shopivo delivery microservice built with Typescript, Express and PostgreSQL.
+  links:
+    - title: Shopivo Delivery API
+      url: http://delivery.shopivo.online
+  annotations:
+    github.com/project-slug: Smikey1org/shopivo-delivery-service
+    backstage.io/techdocs-ref: dir:.
+spec:
+  # Allowed: service, website, library
+  type: service
+
+  owner: shopivo-delivery-team
+
+  # Allowed: experimental, production, deprecated
+  lifecycle: experimental

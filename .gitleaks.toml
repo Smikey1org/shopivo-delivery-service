@@ -1,0 +1,8 @@
+
+title = "Shopivo Gitleaks Configuration"
+
+[allowlist]
+description = "Ignore ArgoCD example private key in Helm values"
+paths = [
+    '''argocd/helm/argocd-values\.yml$'''
+]
