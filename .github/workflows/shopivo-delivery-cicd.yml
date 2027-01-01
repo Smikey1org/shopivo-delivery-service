@@ -535,7 +535,7 @@ jobs:
         run: |
           argocd app create \
             shopivo-delivery-service-image-updater-app \
-            --file argocd/image-updater/shopivo-delivery-service-image-updater-app.yaml \
+            --file argocd/apps/shopivo-delivery-service-image-updater-app.yaml \
             --upsert
 
  
